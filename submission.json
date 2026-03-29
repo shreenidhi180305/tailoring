@@ -1,0 +1,6 @@
+{
+  "prompt": "A realistic scene of a tailor making an extremely tight, perfectly fitted suit on one mannequin, but many other mannequins around cannot wear it, cinematic lighting, no text, no diagrams",
+  "model": "DALL·E 3",
+  "concept": "overfitting",
+  "metaphor": "A suit perfectly tailored to one mannequin but unusable for others shows memorization instead of generalization"
+}
